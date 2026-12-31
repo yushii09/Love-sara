@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SARA | Our Love Story 2027</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ background:linear-gradient(135deg,#190916,#51132f,#a52d58);
+ color:white;
+ font-family:Poppins,sans-serif;
+ min-height:100vh;
+ overflow-x:hidden;
+}
+
+.page{
+ display:none;
+ min-height:100vh;
+ padding:35px 20px;
+ text-align:center;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ position:relative;
+ overflow:hidden;
+}
+
+.page.active{display:flex}
+
+h1{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(48px,10vw,85px);
+ color:#ffb7d0;
+ text-shadow:0 0 20px #ff4d88;
+ margin:15px;
+}
+
+h2{color:#ffc0d7;margin:15px}
+
+p{line-height:1.9;max-width:650px;margin:12px auto}
+
+button{
+ border:1px solid #ffb4ce;
+ background:linear-gradient(135deg,#ff6b9c,#a51f55);
+ color:white;
+ padding:13px 25px;
+ border-radius:30px;
+ font-size:15px;
+ cursor:pointer;
+ margin:12px 5px;
+ box-shadow:0 5px 20px #ff408055;
+ transition:.3s;
+}
+
+button:hover{transform:scale(1.08)}
+
+.glass{
+ width:min(95%,650px);
+ background:#ffffff12;
+ border:1px solid #ffffff35;
+ backdrop-filter:blur(15px);
+ border-radius:25px;
+ padding:30px 20px;
+ box-shadow:0 15px 50px #0005;
+}
+
+.envelope{
+ font-size:100px;
+ cursor:pointer;
+ animation:float 2s infinite ease-in-out;
+}
+
+.open{
+ font-size:25px;
+ letter-spacing:8px;
+ color:#ffb4d0;
+ font-weight:bold;
+ cursor:pointer;
+}
+
+@keyframes float{
+ 50%{transform:translateY(-15px) rotate(3deg)}
+}
+
+.heart{
+ position:fixed;
+ bottom:-30px;
+ color:#ff174f;
+ font-size:25px;
+ pointer-events:none;
+ z-index:10;
+ animation:fly 5s linear forwards;
+}
+
+@keyframes fly{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.rose{
+ position:fixed;
+ top:-40px;
+ font-size:25px;
+ pointer-events:none;
+ z-index:10;
+ animation:fall 6s linear forwards;
+}
+
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(360deg);opacity:0}
+}
+
+.photo-grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin:20px auto;
+ max-width:500px;
+}
+
+.photo-grid img{
+ width:100%;
+ height:190px;
+ object-fit:cover;
+ border-radius:17px;
+ border:2px solid #ff9fbe;
+ box-shadow:0 5px 20px #ff408044;
+}
+
+.week{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:10px;
+ max-width:450px;
+ margin:20px auto;
+ width:100%;
+}
+
+.day{
+ background:#ffffff17;
+ border:1px solid #ff9cbd;
+ padding:17px 5px;
+ border-radius:15px;
+ color:#ffd5e4;
+}
+
+.day span{
+ display:block;
+ color:#ff315f;
+ font-size:25px;
+ margin-top:8px;
+}
+
+.player{
+ background:#ffffff18;
+ padding:22px;
+ border-radius:20px;
+ margin:20px auto;
+ max-width:420px;
+}
+
+.album{
+ font-size:85px;
+ margin:10px;
+}
+
+audio{width:100%;margin-top:15px}
+
+.final-heart{
+ font-size:100px;
+ color:#ff174f;
+ text-shadow:0 0 25px red;
+ animation:beat 1s infinite;
+}
+
+@keyframes beat{
+ 50%{transform:scale(1.18)}
+}
+
+.footer{
+ margin-top:25px;
+ color:#ffb7d0;
+ font-size:12px;
+}
+
+.nav{margin-top:25px}
+
+@media(max-width:400px){
+ .photo-grid img{height:145px}
+ .glass{padding:22px 14px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+<section class="page active" id="cover">
+ <div class="glass">
+  <div class="envelope" onclick="nextPage(1)">💌</div>
+  <h1>For Sara</h1>
+  <p>A little surprise made with all my love...</p>
+  <div class="open" onclick="nextPage(1)">OPEN ❤️</div>
+  <p>Tap to discover your surprise</p>
+ </div>
+ <div class="footer">MADE WITH LOVE • 2027</div>
+</section>
+
+<!-- PAGE 1 -->
+<section class="page" id="p1">
+ <div class="glass">
+  <h1>Happy New Year</h1>
+  <h2>2027 • Our New Beginning ✨</h2>
+
+  <p>
+   My beautiful Sara,
+   <br><br>
+   A new year is beginning, and I only have one wish:
+   to have you by my side through every moment.
+   <br><br>
+   I hope 2027 brings you endless happiness,
+   beautiful memories, success and beautiful surprises.
+   <br><br>
+   Thank you for being a special part of my life.
+   Every new day with you is a gift.
+   <br><br>
+   Let's make this year unforgettable together.
+   <br><br>
+   I LOVE YOU, SARA. ❤️
+  </p>
+
+  <h2>365 New Days, One Beautiful Love.</h2>
+  <button onclick="nextPage(2)">Continue ❤️</button>
+ </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="p2">
+ <div class="glass">
+  <h1>Our Song</h1>
+  <p>Every love story has a soundtrack...</p>
+
+  <div class="player">
+   <div class="album">🎵❤️</div>
+   <h2>BLEU LOVE</h2>
+   <p>ElGrandeToto</p>
+
+   <!-- Add your legally obtained audio file here -->
+   <audio id="song1" controls loop>
+    <source src="bleu-love.mp3" type="audio/mpeg">
+   </audio>
+
+   <p>Press play and let the music speak for us.</p>
+  </div>
+
+  <button onclick="nextPage(3)">Our Memories 💗</button>
+ </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="p3">
+ <div class="glass">
+  <h1>My Beautiful Sara</h1>
+  <h2>Every picture tells a story ❤️</h2>
+
+  <div class="photo-grid">
+   <img src="sara1.jpg" alt="Sara photo 1">
+   <img src="sara2.jpg" alt="Sara photo 2">
+   <img src="sara3.jpg" alt="Sara photo 3">
+   <img src="sara4.jpg" alt="Sara photo 4">
+  </div>
+
+  <p>
+   No picture could ever describe how beautiful you are.
+   You are my favorite memory and my sweetest dream.
+  </p>
+
+  <button onclick="nextPage(4)">Next Surprise 💌</button>
+ </div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="p4">
+ <div class="glass">
+  <h1>Seven Days of Love</h1>
+  <p>Every day, every week, every year...</p>
+
+  <div class="week">
+   <div class="day">MONDAY<span>❤️</span>I LOVE YOU</div>
+   <div class="day">TUESDAY<span>❤️</span>I LOVE YOU</div>
+   <div class="day">WEDNESDAY<span>❤️</span>I LOVE YOU</div>
+   <div class="day">THURSDAY<span>❤️</span>I LOVE YOU</div>
+   <div class="day">FRIDAY<span>❤️</span>I LOVE YOU</div>
+   <div class="day">SATURDAY<span>❤️</span>I LOVE YOU</div>
+   <div class="day">SUNDAY<span>❤️</span>I LOVE YOU</div>
+  </div>
+
+  <h2>7 Days • 1 Heart • Endless Love</h2>
+  <button onclick="nextPage(5)">The Final Surprise 💍</button>
+ </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="p5">
+ <div class="glass">
+  <h1>Forever Yours</h1>
+
+  <div class="final-heart">❤️‍🔥</div>
+
+  <h2>My Love, My Sara</h2>
+
+  <p>
+   If I could make one wish for 2027,
+   it would be to see you smile every single day.
+   <br><br>
+   May your life be filled with happiness,
+   your dreams become reality,
+   and your heart never know sadness.
+   <br><br>
+   I promise to cherish every moment,
+   every smile and every memory we create.
+   <br><br>
+   No matter what tomorrow brings,
+   I hope we keep choosing each other.
+   <br><br>
+   You are my favorite person,
+   my happiness and my beautiful story.
+  </p>
+
+  <div class="player">
+   <div class="album">💗🎶</div>
+   <h2>OUR LOVE SONG</h2>
+   <audio controls loop>
+    <source src="love-song.mp3" type="audio/mpeg">
+   </audio>
+  </div>
+
+  <h1>I LOVE YOU SARA</h1>
+  <h2>❤️ Forever & Always ❤️</h2>
+
+  <button onclick="nextPage(1)">Read Again 💌</button>
+ </div>
+</section>
+
+<script>
+let current=0;
+let effects=null;
+
+function nextPage(number){
+ document.getElementById("cover").classList.remove("active");
+ for(let i=1;i<=5;i++){
+  document.getElementById("p"+i).classList.remove("active");
+ }
+ document.getElementById("p"+number).classList.add("active");
+ current=number;
+ window.scrollTo(0,0);
+
+ if(number===2){
+  startEffects();
+ }else{
+  stopEffects();
+ }
+}
+
+function createHeart(){
+ const h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML=["❤️","💗","💕","💖"][Math.floor(Math.random()*4)];
+ h.style.left=Math.random()*100+"vw";
+ h.style.animationDuration=(3+Math.random()*4)+"s";
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),7000);
+}
+
+function createRose(){
+ const r=document.createElement("div");
+ r.className="rose";
+ r.innerHTML=["🌹","🌸","🌷"][Math.floor(Math.random()*3)];
+ r.style.left=Math.random()*100+"vw";
+ r.style.animationDuration=(4+Math.random()*3)+"s";
+ document.body.appendChild(r);
+ setTimeout(()=>r.remove(),7000);
+}
+
+function startEffects(){
+ stopEffects();
+ effects=setInterval(()=>{
+  createHeart();
+  if(Math.random()>.5)createRose();
+ },350);
+}
+
+function stopEffects(){
+ if(effects)clearInterval(effects);
+ effects=null;
+}
+</script>
+
+</body>
+</html>
